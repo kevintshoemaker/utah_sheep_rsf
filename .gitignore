@@ -1,0 +1,35 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Node
+node_modules/
+package-lock.json
+
+# Data, caches and outputs: NOT to be shared publicly without formal permission
+*.csv
+*.xlsx
+*.xls
+*.RData
+*.rda
+*.gpkg
+*.kml
+*.kmz
+*.geojson
+*.gpx
+*.zip
+*.rds
+*.tif
+*.tif.aux.xml
+*.ovr
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.docx
+*.png
+*.jpg
+*.log
